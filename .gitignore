@@ -1,0 +1,19 @@
+# Временные файлы сборки
+build/
+*.vvp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Результаты симулятора
+results.xml
+
+# Настройки IDE
+.vscode/
+.idea/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
