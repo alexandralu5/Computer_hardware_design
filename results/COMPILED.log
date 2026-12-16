@@ -1,0 +1,5 @@
+VCD info: dumpfile results/compiled.vcd opened for output.
+PASS N=   10 mode=    9 count=    4
+PASS N=    4 mode=65535 count=    2
+PASS N=    0 mode=    0 count=    0
+tests/tb.v:76: $finish called at 12270000 (1ps)

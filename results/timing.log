@@ -1,0 +1,439 @@
+Warning: No PCF file specified; IO pins will be placed automatically
+
+Info: Packing constants..
+Info: Packing IOs..
+Info: Packing LUT-FFs..
+Info:     1286 LCs used as LUT4 only
+Info:      332 LCs used as LUT4 and DFF
+Info: Packing non-LUT FFs..
+Info:      204 LCs used as DFF only
+Info: Packing carries..
+Info:       56 LCs used as CARRY only
+Info: Packing indirect carry+LUT pairs...
+Info:       24 LUTs merged into carry LCs
+Info: Packing RAMs..
+Info: Placing PLLs..
+Info: Packing special functions..
+Info: Packing PLLs..
+Info: Promoting globals..
+Info: promoting clk$SB_IO_IN (fanout 554)
+Info: promoting rst$SB_IO_IN [reset] (fanout 366)
+Info: promoting mem.ram.0.0_WCLKE_SB_DFF_Q_D_SB_LUT4_O_I3_SB_LUT4_I2_O [cen] (fanout 256)
+Info: promoting mem.ram.0.0_WCLKE_SB_DFF_Q_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_I1_1_O [cen] (fanout 64)
+Info: promoting $PACKER_GND_NET (fanout 16)
+Info: Constraining chains...
+Info:       36 LCs used to legalise carry chains.
+Info: Checksum: 0x9d94fcf6
+
+Info: Device utilisation:
+Info: 	         ICESTORM_LC:    1892/   7680    24%
+Info: 	        ICESTORM_RAM:      17/     32    53%
+Info: 	               SB_IO:      90/    206    43%
+Info: 	               SB_GB:       5/      8    62%
+Info: 	        ICESTORM_PLL:       0/      2     0%
+Info: 	         SB_WARMBOOT:       0/      1     0%
+
+Info: Placed 0 cells based on constraints.
+Info: Creating initial analytic placement for 1719 cells, random placement wirelen = 53455.
+Info:     at initial placer iter 0, wirelen = 2315
+Info:     at initial placer iter 1, wirelen = 2508
+Info:     at initial placer iter 2, wirelen = 2294
+Info:     at initial placer iter 3, wirelen = 2498
+Info: Running main analytical placer, max placement attempts per cell = 502002.
+Info:     at iteration #1, type ALL: wirelen solved = 2309, spread = 13734, legal = 14431; time = 0.08s
+Info:     at iteration #2, type ALL: wirelen solved = 2368, spread = 12312, legal = 13028; time = 0.09s
+Info:     at iteration #3, type ALL: wirelen solved = 2701, spread = 11092, legal = 11836; time = 0.11s
+Info:     at iteration #4, type ALL: wirelen solved = 2964, spread = 10862, legal = 11647; time = 0.11s
+Info:     at iteration #5, type ALL: wirelen solved = 3007, spread = 11228, legal = 11867; time = 0.11s
+Info:     at iteration #6, type ALL: wirelen solved = 3235, spread = 11135, legal = 11779; time = 0.08s
+Info:     at iteration #7, type ALL: wirelen solved = 3571, spread = 10908, legal = 11487; time = 0.08s
+Info:     at iteration #8, type ALL: wirelen solved = 3919, spread = 10953, legal = 11623; time = 0.09s
+Info:     at iteration #9, type ALL: wirelen solved = 4190, spread = 10933, legal = 11584; time = 0.10s
+Info:     at iteration #10, type ALL: wirelen solved = 4391, spread = 10608, legal = 11240; time = 0.08s
+Info:     at iteration #11, type ALL: wirelen solved = 4567, spread = 10554, legal = 11210; time = 0.08s
+Info:     at iteration #12, type ALL: wirelen solved = 4694, spread = 10465, legal = 11113; time = 0.12s
+Info:     at iteration #13, type ALL: wirelen solved = 4669, spread = 10357, legal = 11300; time = 0.14s
+Info:     at iteration #14, type ALL: wirelen solved = 4802, spread = 10322, legal = 11249; time = 0.14s
+Info:     at iteration #15, type ALL: wirelen solved = 4878, spread = 10480, legal = 11309; time = 0.13s
+Info:     at iteration #16, type ALL: wirelen solved = 5073, spread = 10215, legal = 11020; time = 0.10s
+Info:     at iteration #17, type ALL: wirelen solved = 5127, spread = 10232, legal = 10834; time = 0.10s
+Info:     at iteration #18, type ALL: wirelen solved = 5211, spread = 10037, legal = 10832; time = 0.10s
+Info:     at iteration #19, type ALL: wirelen solved = 5327, spread = 9979, legal = 10760; time = 0.11s
+Info:     at iteration #20, type ALL: wirelen solved = 5327, spread = 10006, legal = 10753; time = 0.10s
+Info:     at iteration #21, type ALL: wirelen solved = 5452, spread = 10017, legal = 10670; time = 0.12s
+Info:     at iteration #22, type ALL: wirelen solved = 5587, spread = 9952, legal = 10614; time = 0.11s
+Info:     at iteration #23, type ALL: wirelen solved = 5572, spread = 9919, legal = 10687; time = 0.10s
+Info:     at iteration #24, type ALL: wirelen solved = 5612, spread = 9875, legal = 10760; time = 0.12s
+Info:     at iteration #25, type ALL: wirelen solved = 5596, spread = 9911, legal = 10611; time = 0.11s
+Info:     at iteration #26, type ALL: wirelen solved = 5641, spread = 10075, legal = 10549; time = 0.10s
+Info:     at iteration #27, type ALL: wirelen solved = 5780, spread = 9928, legal = 11104; time = 0.15s
+Info:     at iteration #28, type ALL: wirelen solved = 5749, spread = 9960, legal = 10620; time = 0.14s
+Info:     at iteration #29, type ALL: wirelen solved = 5845, spread = 10092, legal = 10879; time = 0.12s
+Info:     at iteration #30, type ALL: wirelen solved = 5952, spread = 9900, legal = 10820; time = 0.11s
+Info:     at iteration #31, type ALL: wirelen solved = 5930, spread = 9918, legal = 10667; time = 0.08s
+Info: HeAP Placer Time: 4.14s
+Info:   of which solving equations: 2.55s
+Info:   of which spreading cells: 0.21s
+Info:   of which strict legalisation: 0.83s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 1466, wirelen = 10549
+Info:   at iteration #5: temp = 0.000000, timing cost = 1269, wirelen = 7876
+Info:   at iteration #10: temp = 0.000000, timing cost = 1234, wirelen = 7474
+Info:   at iteration #15: temp = 0.000000, timing cost = 1257, wirelen = 7310
+Info:   at iteration #20: temp = 0.000000, timing cost = 1257, wirelen = 7138
+Info:   at iteration #23: temp = 0.000000, timing cost = 1225, wirelen = 7109
+Info: SA placement time 3.25s
+
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 28.33 MHz (PASS at 10.00 MHz)
+
+Info: Clock '$PACKER_GND_NET_$glb_clk' has no interior paths
+
+Info: Max delay <async>                       -> posedge clk$SB_IO_IN_$glb_clk: 9.40 ns
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk -> <async>                      : 4.26 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 8 endpoint(s)
+Info:          + represents [1,8) endpoint(s)
+Info: [ 64700,  66404) |****************+
+Info: [ 66404,  68108) |*********+
+Info: [ 68108,  69812) |**************************+
+Info: [ 69812,  71516) |**************************+
+Info: [ 71516,  73220) |************************************************************
+Info: [ 73220,  74924) |**************************+
+Info: [ 74924,  76628) |**********+
+Info: [ 76628,  78332) |***+
+Info: [ 78332,  80036) |+
+Info: [ 80036,  81740) |
+Info: [ 81740,  83444) |
+Info: [ 83444,  85148) |
+Info: [ 85148,  86852) |
+Info: [ 86852,  88556) |
+Info: [ 88556,  90260) |+
+Info: [ 90260,  91964) |***********+
+Info: [ 91964,  93668) |****************+
+Info: [ 93668,  95372) |**+
+Info: [ 95372,  97076) |****+
+Info: [ 97076,  98780) |********************************************+
+Info: Checksum: 0x543333ca
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 7227 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |       71        928 |   71   928 |      6352|       0.76       0.76|
+Info:       2000 |      179       1820 |  108   892 |      5582|       0.44       1.20|
+Info:       3000 |      350       2649 |  171   829 |      4936|       0.38       1.58|
+Info:       4000 |      487       3499 |  137   850 |      4170|       0.46       2.04|
+Info:       5000 |      963       4023 |  476   524 |      3826|       0.31       2.35|
+Info:       6000 |     1412       4543 |  449   520 |      3379|       0.26       2.60|
+Info:       7000 |     1718       5229 |  306   686 |      2823|       0.30       2.90|
+Info:       8000 |     1976       5936 |  258   707 |      2196|       0.28       3.18|
+Info:       9000 |     2416       6468 |  440   532 |      1874|       0.49       3.67|
+Info:      10000 |     2811       7032 |  395   564 |      1426|       0.59       4.26|
+Info:      11000 |     3227       7616 |  416   584 |      1108|       0.46       4.72|
+Info:      12000 |     3626       8217 |  399   601 |       695|       0.62       5.34|
+Info:      13000 |     4026       8813 |  400   596 |       288|       0.99       6.33|
+Info:      13480 |     4166       9152 |  140   339 |         0|       0.71       7.05|
+Info: Routing complete.
+Info: Router1 time 7.05s
+Info: Checksum: 0x21a458e0
+
+Info: Critical path report for clock 'clk$SB_IO_IN_$glb_clk' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  0.54  0.54 Source cpu.instruction_SB_LUT4_O_6_LC.O
+Info:    routing  0.59  1.13 Net cpu.ir[9] (2,6) -> (3,5)
+Info:                          Sink cpu.ir_SB_LUT4_I0_1_LC.I0
+Info:                          Defined in:
+Info:                               rtl/soc_top.v:73.11-73.71
+Info:                               rtl/cpu.v:21.57-21.59
+Info:                               rtl/cpu.v:68.16-68.113
+Info:      logic  0.45  1.58 Source cpu.ir_SB_LUT4_I0_1_LC.O
+Info:    routing  1.27  2.85 Net cpu.b_SB_LUT4_O_10_I0_SB_LUT4_O_I3[2] (3,5) -> (5,2)
+Info:                          Sink cpu.b_SB_LUT4_O_8_I0_SB_LUT4_O_I3_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.38  3.23 Source cpu.b_SB_LUT4_O_8_I0_SB_LUT4_O_I3_SB_LUT4_O_LC.O
+Info:    routing  0.59  3.82 Net cpu.b_SB_LUT4_O_8_I0_SB_LUT4_O_I3[3] (5,2) -> (5,2)
+Info:                          Sink cpu.b_SB_LUT4_O_8_I0_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  4.13 Source cpu.b_SB_LUT4_O_8_I0_SB_LUT4_O_LC.O
+Info:    routing  0.59  4.72 Net cpu.b_SB_LUT4_O_8_I0[2] (5,2) -> (5,2)
+Info:                          Sink cpu.b_SB_LUT4_O_8_LC.I2
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.38  5.10 Source cpu.b_SB_LUT4_O_8_LC.O
+Info:    routing  1.33  6.43 Net wd[3] (5,2) -> (5,7)
+Info:                          Sink cpu.b_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_4_LC.I2
+Info:                          Defined in:
+Info:                               rtl/soc_top.v:69.31-69.33
+Info:      logic  0.38  6.80 Source cpu.b_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_4_LC.O
+Info:    routing  0.96  7.76 Net cpu.b_SB_LUT4_O_I2_SB_LUT4_I0_O[3] (5,7) -> (5,9)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_5_LC.I2
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.23  7.99 Source cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_5_LC.COUT
+Info:    routing  0.00  7.99 Net cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3[4] (5,9) -> (5,9)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/soc_top.v:73.11-73.71
+Info:                               rtl/cpu.v:13.27-13.34
+Info:                               rtl/cpu.v:69.6-69.50
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/arith_map.v:51.21-51.22
+Info:      logic  0.13  8.12 Source cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  8.12 Net cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3[5] (5,9) -> (5,9)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_4_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/soc_top.v:73.11-73.71
+Info:                               rtl/cpu.v:13.27-13.34
+Info:                               rtl/cpu.v:69.6-69.50
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/arith_map.v:51.21-51.22
+Info:      logic  0.13  8.25 Source cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_4_LC.COUT
+Info:    routing  0.00  8.25 Net cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3[6] (5,9) -> (5,9)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/soc_top.v:73.11-73.71
+Info:                               rtl/cpu.v:13.27-13.34
+Info:                               rtl/cpu.v:69.6-69.50
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/arith_map.v:51.21-51.22
+Info:      logic  0.13  8.37 Source cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_3_LC.COUT
+Info:    routing  0.00  8.37 Net cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3[7] (5,9) -> (5,9)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_2_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/soc_top.v:73.11-73.71
+Info:                               rtl/cpu.v:13.27-13.34
+Info:                               rtl/cpu.v:69.6-69.50
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/arith_map.v:51.21-51.22
+Info:      logic  0.13  8.50 Source cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_2_LC.COUT
+Info:    routing  0.20  8.69 Net cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3[8] (5,9) -> (5,10)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_1_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/soc_top.v:73.11-73.71
+Info:                               rtl/cpu.v:13.27-13.34
+Info:                               rtl/cpu.v:69.6-69.50
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/arith_map.v:51.21-51.22
+Info:      logic  0.13  8.82 Source cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_1_LC.COUT
+Info:    routing  0.00  8.82 Net cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3[9] (5,10) -> (5,10)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/soc_top.v:73.11-73.71
+Info:                               rtl/cpu.v:13.27-13.34
+Info:                               rtl/cpu.v:69.6-69.50
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/arith_map.v:51.21-51.22
+Info:      logic  0.13  8.95 Source cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  8.95 Net cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3[10] (5,10) -> (5,10)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_11_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/soc_top.v:73.11-73.71
+Info:                               rtl/cpu.v:13.27-13.34
+Info:                               rtl/cpu.v:69.6-69.50
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/arith_map.v:51.21-51.22
+Info:      logic  0.13  9.07 Source cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_11_LC.COUT
+Info:    routing  0.00  9.07 Net cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3[11] (5,10) -> (5,10)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_10_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/soc_top.v:73.11-73.71
+Info:                               rtl/cpu.v:13.27-13.34
+Info:                               rtl/cpu.v:69.6-69.50
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/arith_map.v:51.21-51.22
+Info:      logic  0.13  9.20 Source cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_10_LC.COUT
+Info:    routing  0.00  9.20 Net cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3[12] (5,10) -> (5,10)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_9_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/soc_top.v:73.11-73.71
+Info:                               rtl/cpu.v:13.27-13.34
+Info:                               rtl/cpu.v:69.6-69.50
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/arith_map.v:51.21-51.22
+Info:      logic  0.13  9.32 Source cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_9_LC.COUT
+Info:    routing  0.00  9.32 Net cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3[13] (5,10) -> (5,10)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_8_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/soc_top.v:73.11-73.71
+Info:                               rtl/cpu.v:13.27-13.34
+Info:                               rtl/cpu.v:69.6-69.50
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/arith_map.v:51.21-51.22
+Info:      logic  0.13  9.45 Source cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_8_LC.COUT
+Info:    routing  0.26  9.71 Net cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3[14] (5,10) -> (5,10)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_7_LC.I3
+Info:                          Defined in:
+Info:                               rtl/soc_top.v:73.11-73.71
+Info:                               rtl/cpu.v:13.27-13.34
+Info:                               rtl/cpu.v:69.6-69.50
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/arith_map.v:51.21-51.22
+Info:      logic  0.31  10.02 Source cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I1_SB_LUT4_O_I2_SB_LUT4_I0_O_SB_LUT4_O_I3_SB_LUT4_I3_7_LC.O
+Info:    routing  0.59  10.61 Net cpu.rf.wd_SB_LUT4_O_9_I0_SB_LUT4_O_I1_SB_LUT4_O_1_I2_SB_LUT4_O_I2[14] (5,10) -> (5,10)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I0_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_O_LC.I1
+Info:                          Defined in:
+Info:                               rtl/soc_top.v:73.11-73.71
+Info:                               rtl/cpu.v:13.27-13.34
+Info:                               rtl/cpu.v:69.6-69.50
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/arith_map.v:33.26-33.27
+Info:      logic  0.40  11.01 Source cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I0_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_O_LC.O
+Info:    routing  1.33  12.34 Net cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I0_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I1[0] (5,10) -> (6,14)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I0_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_LC.I1
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.40  12.74 Source cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I0_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_LC.O
+Info:    routing  0.59  13.33 Net cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_O_I1_SB_LUT4_O_2_I0_SB_LUT4_O_I0_SB_LUT4_O_I2_SB_LUT4_O_I3[3] (6,14) -> (5,15)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_9_I0_SB_LUT4_O_I1_SB_LUT4_O_1_I2_SB_LUT4_O_I0_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  13.64 Source cpu.rf.wd_SB_LUT4_O_9_I0_SB_LUT4_O_I1_SB_LUT4_O_1_I2_SB_LUT4_O_I0_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_LC.O
+Info:    routing  0.59  14.23 Net cpu.rf.wd_SB_LUT4_O_9_I0_SB_LUT4_O_I1_SB_LUT4_O_1_I2_SB_LUT4_O_I0_SB_LUT4_O_I2_SB_LUT4_O_I2[0] (5,15) -> (5,15)
+Info:                          Sink mem.ram.0.0_RDATA_14_SB_LUT4_I0_O_SB_LUT4_I3_O_SB_LUT4_O_I1_SB_LUT4_O_1_I0_SB_LUT4_O_2_I1_SB_LUT4_O_2_LC.I0
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.45  14.68 Source mem.ram.0.0_RDATA_14_SB_LUT4_I0_O_SB_LUT4_I3_O_SB_LUT4_O_I1_SB_LUT4_O_1_I0_SB_LUT4_O_2_I1_SB_LUT4_O_2_LC.O
+Info:    routing  0.59  15.27 Net mem.ram.0.0_RDATA_14_SB_LUT4_I0_O_SB_LUT4_I3_O_SB_LUT4_O_I1_SB_LUT4_O_1_I0_SB_LUT4_O_2_I1[0] (5,15) -> (6,14)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_I2_O_SB_LUT4_O_4_I2_SB_LUT4_O_I0_SB_LUT4_O_1_I0_SB_LUT4_O_LC.I0
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.45  15.72 Source cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_I2_O_SB_LUT4_O_4_I2_SB_LUT4_O_I0_SB_LUT4_O_1_I0_SB_LUT4_O_LC.O
+Info:    routing  0.59  16.30 Net cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_I2_O_SB_LUT4_O_4_I2_SB_LUT4_O_I0_SB_LUT4_O_1_I0[2] (6,14) -> (6,13)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_I2_O_SB_LUT4_O_4_I2_SB_LUT4_O_I0_SB_LUT4_O_1_LC.I2
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.38  16.68 Source cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_I2_O_SB_LUT4_O_4_I2_SB_LUT4_O_I0_SB_LUT4_O_1_LC.O
+Info:    routing  0.59  17.27 Net cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_I2_O_SB_LUT4_O_4_I2_SB_LUT4_O_I0[1] (6,13) -> (6,12)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_I2_O_SB_LUT4_O_4_I2_SB_LUT4_O_LC.I1
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.40  17.67 Source cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_I2_O_SB_LUT4_O_4_I2_SB_LUT4_O_LC.O
+Info:    routing  1.90  19.57 Net cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_I2_O_SB_LUT4_O_4_I2[1] (6,12) -> (17,11)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_I2_O_SB_LUT4_O_4_LC.I2
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.38  19.95 Source cpu.rf.wd_SB_LUT4_O_12_I0_SB_LUT4_I2_O_SB_LUT4_O_4_LC.O
+Info:    routing  1.33  21.28 Net dip_SB_LUT4_I3_O[0] (17,11) -> (17,7)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_9_I1_SB_LUT4_O_I0_SB_LUT4_O_I1_SB_LUT4_O_1_I0_SB_LUT4_O_1_I0_SB_LUT4_O_1_I0_SB_LUT4_O_I0_SB_LUT4_O_1_I3_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               rtl/soc_top.v:74.42-75.63
+Info:                               rtl/soc_top.v:0.0-0.0
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/arith_map.v:51.21-51.22
+Info:      logic  0.38  21.66 Source cpu.rf.wd_SB_LUT4_O_9_I1_SB_LUT4_O_I0_SB_LUT4_O_I1_SB_LUT4_O_1_I0_SB_LUT4_O_1_I0_SB_LUT4_O_1_I0_SB_LUT4_O_I0_SB_LUT4_O_1_I3_SB_LUT4_O_LC.O
+Info:    routing  0.59  22.25 Net cpu.rf.wd_SB_LUT4_O_9_I1_SB_LUT4_O_I0_SB_LUT4_O_I1_SB_LUT4_O_1_I0_SB_LUT4_O_1_I0_SB_LUT4_O_1_I0_SB_LUT4_O_I0_SB_LUT4_O_1_I3[3] (17,7) -> (17,8)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_9_I1_SB_LUT4_O_I0_SB_LUT4_O_I1_SB_LUT4_O_1_I0_SB_LUT4_O_1_I0_SB_LUT4_O_1_I0_SB_LUT4_O_I0_SB_LUT4_O_1_LC.I3
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  22.56 Source cpu.rf.wd_SB_LUT4_O_9_I1_SB_LUT4_O_I0_SB_LUT4_O_I1_SB_LUT4_O_1_I0_SB_LUT4_O_1_I0_SB_LUT4_O_1_I0_SB_LUT4_O_I0_SB_LUT4_O_1_LC.O
+Info:    routing  0.59  23.15 Net cpu.rf.wd_SB_LUT4_O_9_I1_SB_LUT4_O_I0_SB_LUT4_O_I1_SB_LUT4_O_1_I0_SB_LUT4_O_1_I0_SB_LUT4_O_1_I0_SB_LUT4_O_I0[0] (17,8) -> (18,8)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_9_I1_SB_LUT4_O_I0_SB_LUT4_O_I1_SB_LUT4_O_1_I0_SB_LUT4_O_1_I0_SB_LUT4_O_1_I0_SB_LUT4_O_LC.I0
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.45  23.60 Source cpu.rf.wd_SB_LUT4_O_9_I1_SB_LUT4_O_I0_SB_LUT4_O_I1_SB_LUT4_O_1_I0_SB_LUT4_O_1_I0_SB_LUT4_O_1_I0_SB_LUT4_O_LC.O
+Info:    routing  0.59  24.19 Net cpu.rf.wd_SB_LUT4_O_9_I1_SB_LUT4_O_I0_SB_LUT4_O_I1_SB_LUT4_O_1_I0_SB_LUT4_O_1_I0_SB_LUT4_O_1_I0[1] (18,8) -> (18,9)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_9_I1_SB_LUT4_O_I0_SB_LUT4_O_I1_SB_LUT4_O_1_I0_SB_LUT4_O_1_I0_SB_LUT4_O_1_LC.I1
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.40  24.58 Source cpu.rf.wd_SB_LUT4_O_9_I1_SB_LUT4_O_I0_SB_LUT4_O_I1_SB_LUT4_O_1_I0_SB_LUT4_O_1_I0_SB_LUT4_O_1_LC.O
+Info:    routing  1.33  25.92 Net cpu.rf.wd_SB_LUT4_O_9_I1_SB_LUT4_O_I0_SB_LUT4_O_I1_SB_LUT4_O_1_I0_SB_LUT4_O_1_I0[3] (18,9) -> (18,13)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_9_I1_SB_LUT4_O_I0_SB_LUT4_O_I1_SB_LUT4_O_1_I0_SB_LUT4_O_1_LC.I3
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  26.23 Source cpu.rf.wd_SB_LUT4_O_9_I1_SB_LUT4_O_I0_SB_LUT4_O_I1_SB_LUT4_O_1_I0_SB_LUT4_O_1_LC.O
+Info:    routing  1.27  27.50 Net cpu.rf.wd_SB_LUT4_O_9_I1_SB_LUT4_O_I0_SB_LUT4_O_I1_SB_LUT4_O_1_I0[1] (18,13) -> (14,12)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_9_I1_SB_LUT4_O_I0_SB_LUT4_O_I1_SB_LUT4_O_1_LC.I1
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.40  27.90 Source cpu.rf.wd_SB_LUT4_O_9_I1_SB_LUT4_O_I0_SB_LUT4_O_I1_SB_LUT4_O_1_LC.O
+Info:    routing  0.59  28.49 Net cpu.rf.wd_SB_LUT4_O_9_I1_SB_LUT4_O_I0_SB_LUT4_O_I1[2] (14,12) -> (13,11)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_9_I1_SB_LUT4_O_I0_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.38  28.87 Source cpu.rf.wd_SB_LUT4_O_9_I1_SB_LUT4_O_I0_SB_LUT4_O_LC.O
+Info:    routing  1.27  30.14 Net cpu.rf.wd_SB_LUT4_O_10_I1_SB_LUT4_O_1_I2[0] (13,11) -> (13,7)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_10_I1_SB_LUT4_O_1_LC.I0
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.45  30.59 Source cpu.rf.wd_SB_LUT4_O_10_I1_SB_LUT4_O_1_LC.O
+Info:    routing  2.12  32.71 Net cpu.rf.wd_SB_LUT4_O_10_I1[2] (13,7) -> (3,2)
+Info:                          Sink cpu.rf.wd_SB_LUT4_O_10_LC.I2
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.38  33.08 Source cpu.rf.wd_SB_LUT4_O_10_LC.O
+Info:    routing  1.33  34.42 Net cpu.result[5] (3,2) -> (1,4)
+Info:                          Sink cpu.rf.r[0]_SB_DFFESR_Q_5_DFFLC.I0
+Info:                          Defined in:
+Info:                               rtl/soc_top.v:73.11-73.71
+Info:                               rtl/cpu.v:22.35-22.37
+Info:                               rtl/cpu.v:68.16-68.113
+Info:      setup  0.47  34.88 Source cpu.rf.r[0]_SB_DFFESR_Q_5_DFFLC.I0
+Info: 11.33 ns logic, 23.55 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge clk$SB_IO_IN_$glb_clk':
+Info:       type curr  total name
+Info:     source  0.00  0.00 Source rst$sb_io.D_IN_0
+Info:    routing  1.60  1.60 Net rst$SB_IO_IN (0,11) -> (2,7)
+Info:                          Sink cpu.ir_SB_DFFESR_Q_E_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               rtl/soc_top.v:66.13-66.16
+Info:      logic  0.38  1.98 Source cpu.ir_SB_DFFESR_Q_E_SB_LUT4_O_LC.O
+Info:    routing  0.59  2.57 Net cpu.ir_SB_DFFESR_Q_E[1] (2,7) -> (2,6)
+Info:                          Sink cpu.rf.r[6]_SB_DFFESR_Q_R_SB_LUT4_O_I1_SB_LUT4_O_I3_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  2.88 Source cpu.rf.r[6]_SB_DFFESR_Q_R_SB_LUT4_O_I1_SB_LUT4_O_I3_SB_LUT4_O_LC.O
+Info:    routing  0.59  3.47 Net cpu.rf.r[6]_SB_DFFESR_Q_R_SB_LUT4_O_I1_SB_LUT4_O_I3[0] (2,6) -> (1,6)
+Info:                          Sink cpu.rf.r[3]_SB_DFFESR_Q_R_SB_LUT4_O_I3_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.38  3.85 Source cpu.rf.r[3]_SB_DFFESR_Q_R_SB_LUT4_O_I3_SB_LUT4_O_LC.O
+Info:    routing  0.59  4.44 Net cpu.rf.r[3]_SB_DFFESR_Q_R_SB_LUT4_O_I3[2] (1,6) -> (2,7)
+Info:                          Sink cpu.rf.r[7]_SB_DFFESR_Q_R_SB_LUT4_O_LC.I1
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.40  4.84 Source cpu.rf.r[7]_SB_DFFESR_Q_R_SB_LUT4_O_LC.O
+Info:    routing  1.67  6.51 Net cpu.rf.r[7]_SB_DFFESR_Q_R[1] (2,7) -> (4,16)
+Info:                          Sink cpu.rf.r[7]_SB_DFFESR_Q_E_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               ~/soc09-tools/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  6.82 Source cpu.rf.r[7]_SB_DFFESR_Q_E_SB_LUT4_O_LC.O
+Info:    routing  2.73  9.55 Net cpu.rf.r[7]_SB_DFFESR_Q_E (4,16) -> (7,3)
+Info:                          Sink cpu.rf.r[7]_SB_DFFESR_Q_DFFLC.CEN
+Info:      setup  0.10  9.65 Source cpu.rf.r[7]_SB_DFFESR_Q_DFFLC.CEN
+Info: 1.88 ns logic, 7.77 ns routing
+
+Info: Critical path report for cross-domain path 'posedge clk$SB_IO_IN_$glb_clk' -> '<async>':
+Info:       type curr  total name
+Info:   clk-to-q  0.54  0.54 Source mem.video_SB_DFFESR_Q_54_D_SB_LUT4_O_LC.O
+Info:    routing  4.19  4.73 Net video[9]$SB_IO_OUT (19,1) -> (23,33)
+Info:                          Sink video[9]$sb_io.D_OUT_0
+Info:                          Defined in:
+Info:                               rtl/soc_top.v:67.35-67.40
+Info: 0.54 ns logic, 4.19 ns routing
+
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 28.67 MHz (PASS at 10.00 MHz)
+
+Info: Clock '$PACKER_GND_NET_$glb_clk' has no interior paths
+
+Info: Max delay <async>                       -> posedge clk$SB_IO_IN_$glb_clk: 9.65 ns
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk -> <async>                      : 4.73 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 10 endpoint(s)
+Info:          + represents [1,10) endpoint(s)
+Info: [ 65116,  66799) |********+
+Info: [ 66799,  68482) |***+
+Info: [ 68482,  70165) |
+Info: [ 70165,  71848) |************+
+Info: [ 71848,  73531) |******************************************+
+Info: [ 73531,  75214) |************************************************************
+Info: [ 75214,  76897) |*****************+
+Info: [ 76897,  78580) |*****+
+Info: [ 78580,  80263) |+
+Info: [ 80263,  81946) |
+Info: [ 81946,  83629) |
+Info: [ 83629,  85312) |
+Info: [ 85312,  86995) |
+Info: [ 86995,  88678) |
+Info: [ 88678,  90361) |**+
+Info: [ 90361,  92044) |********+
+Info: [ 92044,  93727) |*************+
+Info: [ 93727,  95410) |*+
+Info: [ 95410,  97093) |****+
+Info: [ 97093,  98776) |**********************************+
+1 warning, 0 errors
+
+Info: Program finished normally.

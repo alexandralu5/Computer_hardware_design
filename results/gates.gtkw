@@ -1,0 +1,22 @@
+[timestart] 8005000
+*-14.000000 8055000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+@28
+tb.clk
+@22
+tb.dut.pc[11:0]
+@22
+tb.dut.cpu.ir[15:0]
+@28
+tb.dut.cpu.execute
+@28
+tb.dut.store
+@22
+tb.dut.addr[15:0]
+@22
+tb.dut.wd[15:0]
+@22
+tb.keys[5:0]
+@22
+tb.dip[1:0]
+@22
+tb.led[15:0]

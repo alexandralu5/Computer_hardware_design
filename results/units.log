@@ -1,0 +1,3 @@
+PASS reset, R0, 9 ALU checks (Z/N/C)
+PASS 64 positions, 576 RAY_CAST bits
+tests/units.v:56: $finish called at 93000 (1ps)

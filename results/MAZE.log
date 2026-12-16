@@ -1,0 +1,3 @@
+VCD info: dumpfile results/maze.vcd opened for output.
+PASS held key D: pos=0001 video=0000000000000506
+tests/tb.v:76: $finish called at 4490000 (1ps)

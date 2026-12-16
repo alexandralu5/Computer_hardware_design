@@ -1,0 +1,24 @@
+[timestart] 3605000
+*-14.000000 3655000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+@28
+tb.clk
+@22
+tb.dut.pc[11:0]
+@22
+tb.dut.cpu.ir[15:0]
+@28
+tb.dut.cpu.execute
+@28
+tb.dut.store
+@22
+tb.dut.addr[15:0]
+@22
+tb.dut.wd[15:0]
+@22
+tb.dut.pos[15:0]
+@22
+tb.dut.mask[8:0]
+@22
+tb.dut.cpu.result[15:0]
+@22
+tb.video[63:0]
