@@ -67,6 +67,19 @@ async def stress(dut):
     print(msg)
 
 
+def control(pg, event):
+    """Translate arrows or physical WASD/R keys regardless of keyboard layout."""
+    arrows = {pg.K_UP:"w", pg.K_LEFT:"a", pg.K_DOWN:"s", pg.K_RIGHT:"d"}
+    if event.key in arrows:
+        return arrows[event.key]
+    physical = {pg.KSCAN_W:"w", pg.KSCAN_A:"a", pg.KSCAN_S:"s",
+                pg.KSCAN_D:"d", pg.KSCAN_R:"r"}
+    key = physical.get(getattr(event, "scancode", None))
+    if key:
+        return key
+    return dict(zip(map(ord, "wasdrцфывк"), "wasdrwasdr")).get(event.key)
+
+
 async def window(dut, smoke):
     import pygame as pg
     pg.display.init()
@@ -92,10 +105,11 @@ async def window(dut, smoke):
                 pg.quit()
                 return
             if event.type==pg.KEYDOWN:
-                if event.key==pg.K_r:
+                action = control(pg, event)
+                if action == "r":
                     await reset(dut)
-                elif event.key in map(ord,KEYS) and int(dut.led.value)==1:
-                    await step(dut,chr(event.key))
+                elif action in KEYS and int(dut.led.value)==1:
+                    await step(dut,action)
         pixels = int(dut.video.value)
         pos = int(dut.cpu.rf.r[2].value)
         won = int(dut.led.value)==2
@@ -108,7 +122,7 @@ async def window(dut, smoke):
             lit = pixels>>i & 1
             color = "#6ee7cf" if player and lit else "#f5b566" if lit else "#1b2b44"
             pg.draw.rect(screen,color,box,border_radius=9)
-        screen.blit(small.render("W A S D   Move      R   Restart      Esc   Quit",True,"#d4e0fa"),(28,574))
+        screen.blit(small.render("WASD / Arrows   Move     R   Restart     Esc   Quit",True,"#d4e0fa"),(28,574))
         pg.display.flip()
         if smoke:
             turn += 1
